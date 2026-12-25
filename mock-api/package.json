@@ -1,0 +1,9 @@
+{
+  "name": "restful-api-mock-server",
+  "version": "1.0.0",
+  "description": "Zero-dependency local Mock RESTful API server untuk hands-on lab Flutter (kompatibel 100% dengan schema JSONPlaceholder /posts).",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
